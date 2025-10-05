@@ -46,9 +46,6 @@ void Neopixel4310::act_refresh() {
   if (status != HAL_OK) {Error_Handler();}
   osEventFlagsWait(neopixel4310_tim_pwm_done, NEOPIXEL4310_TIM_PWM_DONE, osFlagsWaitAny,
                    osWaitForever);
-  while(datasentflag == 0) {
-    HAL_Delay(1); 
-  }
 }
 
 void Neopixel4310::set_pwmData(const uint32_t color) {

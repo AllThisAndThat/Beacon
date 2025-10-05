@@ -107,12 +107,17 @@ const osThreadAttr_t Task_Neopixel4310_attributes = {
   .cb_size = sizeof(Control_Neopixel4310),
   .priority = (osPriority_t) osPriorityNormal,
 };
-/* Definitions for Task_ColorSelect */
-osThreadId_t Task_ColorSelectHandle;
-const osThreadAttr_t Task_ColorSelect_attributes = {
-  .name = "Task_ColorSelect",
-  .priority = (osPriority_t) osPriorityHigh,
-  .stack_size = 1000 * 4
+/* Definitions for Task_General */
+osThreadId_t Task_GeneralHandle;
+uint32_t Buffer_General[ 2048 ];
+osStaticThreadDef_t Control_General;
+const osThreadAttr_t Task_General_attributes = {
+  .name = "Task_General",
+  .stack_mem = &Buffer_General[0],
+  .stack_size = sizeof(Buffer_General),
+  .cb_mem = &Control_General,
+  .cb_size = sizeof(Control_General),
+  .priority = (osPriority_t) osPriorityLow,
 };
 /* Definitions for i2c_mutex */
 osMutexId_t i2c_mutexHandle;
@@ -167,8 +172,8 @@ void MX_FREERTOS_Init(void) {
   /* creation of Task_Neopixel4310 */
   Task_Neopixel4310Handle = osThreadNew(Task_Neopixel4310, NULL, &Task_Neopixel4310_attributes);
 
-  /* creation of Task_ColorSelect */
-  Task_ColorSelectHandle = osThreadNew(Task_ColorSelect, NULL, &Task_ColorSelect_attributes);
+  /* creation of Task_General */
+  Task_GeneralHandle = osThreadNew(Task_General, NULL, &Task_General_attributes);
 
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */

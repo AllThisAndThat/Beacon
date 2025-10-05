@@ -57,6 +57,7 @@ HAL_StatusTypeDef I2cDevice::act_pollRead(const uint16_t reg_addr,
                                     uint8_t *data, const size_t size) {
   HAL_StatusTypeDef status = HAL_OK;
   osMutexAcquire(i2c_mutexHandle, osWaitForever);
+
   status = HAL_I2C_Mem_Read(i2c_bus_, dev_addr_, reg_addr,
                             reg_size_, data, size,
                             kTimeout);
@@ -99,7 +100,6 @@ HAL_StatusTypeDef I2cDevice::act_pollVerifyWrite(const uint16_t reg_addr,
   status = this->act_pollWrite(reg_addr, data);
   if (status != HAL_OK) { return status;}
 
-  osDelay(10);
   uint8_t rx_buffer;
   this->act_pollRead(reg_addr, &rx_buffer);
 
@@ -138,9 +138,11 @@ HAL_StatusTypeDef I2cDevice::act_dmaWrite(const uint16_t reg_addr,
   HAL_StatusTypeDef status = HAL_OK;
   osMutexAcquire(i2c_mutexHandle, osWaitForever);
   status = HAL_I2C_Mem_Write_DMA(i2c_bus_, dev_addr_, reg_addr, reg_size_,
-                                 data, size);                     
-  osEventFlagsWait(i2c_dma_done_event_flags, I2C_DMA_FLAG_DONE, osFlagsWaitAny,
-                   osWaitForever);
+                                 data, size);
+  if (status == HAL_OK) {
+    osEventFlagsWait(i2c_dma_done_event_flags, I2C_DMA_FLAG_DONE, osFlagsWaitAny,
+                    osWaitForever);
+  }
   osMutexRelease(i2c_mutexHandle);
   return status;
 }

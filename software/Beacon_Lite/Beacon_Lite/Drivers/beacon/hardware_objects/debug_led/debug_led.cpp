@@ -2,12 +2,17 @@
 
 #include "syscfg.h"
 
-DebugLed::DebugLed(TIM_HandleTypeDef hTim) {
-  hTim_ = hTim;
+DebugLed::DebugLed() {
+
 }
 
 DebugLed::~DebugLed() {
 
+}
+
+
+void DebugLed::init(TIM_HandleTypeDef hTim) {
+  hTim_ = hTim;
 }
 
 HAL_StatusTypeDef DebugLed::set_color(Color color) {

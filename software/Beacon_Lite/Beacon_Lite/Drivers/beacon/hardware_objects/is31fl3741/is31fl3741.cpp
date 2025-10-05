@@ -101,12 +101,13 @@ IS31FL3741::IS31FL3741() {
 
 void IS31FL3741::init() {
   hI2c_ = I2cDevice(&I2c::kBus, I2c::kAddr, I2c::kRegSize);
+  i2c_dma_done_event_flags = osEventFlagsNew(NULL);
+
   act_verifyId();
   act_swReset();
   setup_pullResistor();
   setup_configAndDisable();
   act_refreshBrightness();
-  i2c_dma_done_event_flags = osEventFlagsNew(NULL);
 
   isInit_ = true;
 }
@@ -227,7 +228,7 @@ void IS31FL3741::setup_pullResistor() {
 
 void IS31FL3741::set_page(const Page page) {
   if (page == page_) {return;}
-  HAL_StatusTypeDef status = hI2c_.act_pollVerifyWrite(rUnlock, kUnlock);
+  HAL_StatusTypeDef status = hI2c_.act_pollWrite(rUnlock, kUnlock);
   if (status != HAL_OK) {Error_Handler();}
   status = hI2c_.act_pollWrite(rPageSelect, 
                                 static_cast<uint8_t>(page));

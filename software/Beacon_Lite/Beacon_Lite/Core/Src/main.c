@@ -141,39 +141,6 @@ int main(void)
   MX_I2C2_Init();
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
-  // HAL_ADC_Start_DMA(&hadc1, (uint32_t*)&adc_buffer, BUFFER_SIZE);
-
-  // uint16_t temp = 0;
-  // for (;;) {
-    
-  //   if (half_complete == SETFLAG) {
-  //     start = HAL_GetTick();
-  //     half_complete = RESETFLAG;
-  //     temp = 0;
-
-  //     for (int i = 0; i < BUFFER_SIZE / 2; i++) {
-  //       if (threshold < adc_buffer[i]) {
-  //         temp++;
-  //       }
-  //     }
-      
-  //   }
-    
-
-  //   if (complete == SETFLAG) {
-  //     complete = RESETFLAG;
-
-  //     for (int i = BUFFER_SIZE / 2; i < BUFFER_SIZE; i++) {
-  //       if (threshold < adc_buffer[i]) {
-  //         temp++;
-  //       }
-  //     }
-      
-  //     count = temp;
-  //     elapsed = HAL_GetTick() - start;
-  //   }
-    
-  // }
 
   cpp_main();
 

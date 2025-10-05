@@ -7,11 +7,15 @@
 #include "neopixel_4310.h"
 #include "ano_rotary.h"
 #include "ltr_303als.h"
+#include "debug_led.h"
 
 #ifdef __cplusplus
 extern "C" {
 #endif
   void cpp_main();
+  // Start general task for cover video demonstration
+  void Task_General(void *argument);
+
 #ifdef __cplusplus
 }
 #endif
@@ -34,5 +38,6 @@ extern is31fl3741::IS31FL3741 is31fl3741;
 extern neopixel_4310::Neopixel4310 neopixel4310;
 extern ano_rotary::AnoRotary ano_rotary;
 extern ltr303als::Ltr_303als ltr303als;
+extern DebugLed debugLed;
 } // namespace global_hardware
 #endif

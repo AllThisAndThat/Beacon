@@ -61,3 +61,123 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:\Users\lucas\g
 
 !ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-05 11:23:08.591
 !MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2025-10-05 13:45:18.574 -----------------------------------------------
+eclipse.buildId=Version 1.18.1
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-05 13:45:27.688
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-05 13:45:27.688
+!MESSAGE Log4j2 initialized with config file C:\Users\lucas\github\Beacon\software\Beacon_Lite\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-05 13:45:30.789
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:48:00.281
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:48:00.284
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:48:00.286
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:48:10.103
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:48:10.105
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:48:10.105
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 13:48:20.249
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.6 sec: 68,781 declarations; 362,308 references; 95 unresolved inclusions; 642 syntax errors; 2,503 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:56:35.330
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:56:35.334
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:56:35.335
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 13:56:45.249
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.5 sec: 68,792 declarations; 362,319 references; 95 unresolved inclusions; 642 syntax errors; 2,503 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:57:38.760
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:57:38.761
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 13:57:38.762
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 13:57:48.216
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.3 sec: 68,792 declarations; 362,319 references; 95 unresolved inclusions; 642 syntax errors; 2,503 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:10:55.701
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:10:55.703
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:10:55.705
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 14:11:05.538
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.5 sec: 68,796 declarations; 362,324 references; 95 unresolved inclusions; 642 syntax errors; 2,510 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:18:10.857
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:18:10.858
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:18:10.864
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 14:18:20.457
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.4 sec: 68,798 declarations; 362,324 references; 95 unresolved inclusions; 642 syntax errors; 2,510 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:22:22.472
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:22:22.475
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:22:22.477
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 14:22:32.363
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.7 sec: 68,798 declarations; 362,324 references; 95 unresolved inclusions; 642 syntax errors; 2,510 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:24:47.590
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:24:47.591
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:24:47.594
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 14:24:57.586
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.7 sec: 68,803 declarations; 362,330 references; 95 unresolved inclusions; 642 syntax errors; 2,510 unresolved names (0.58%)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:42:13.350
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:42:13.351
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-10-05 14:42:13.354
+!MESSAGE Unexpected overload for binary operator 28: 'operator =='
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-05 14:42:23.258
+!MESSAGE Indexed 'Beacon_Lite' (1,043 sources, 541 headers) in 12.6 sec: 68,803 declarations; 362,333 references; 95 unresolved inclusions; 642 syntax errors; 2,504 unresolved names (0.58%)
