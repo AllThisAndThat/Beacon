@@ -31,7 +31,7 @@ void Task_ColorSelect(void *argument) {
   // global_hardware::is31fl3741.act_on();
 
   beacon_math::HslColor hsl = {0, 255, 0x80};
-  int delay = 20;
+  constexpr uint32_t delay = 20;
   uint8_t buttonState = 0;
   uint32_t encoderPosition = 0;
   Mode mode = kIdle;
